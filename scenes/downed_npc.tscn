@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bwqlp7qdo1rvb"]
+
+[ext_resource type="Script" uid="uid://i08tgjbqxb3h" path="res://scripts/downed_npc.gd" id="1_bijei"]
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="2_g2bpf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_em3ne"]
+atlas = ExtResource("2_g2bpf")
+region = Rect2(122, 11, 29, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iipco"]
+size = Vector2(22, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pe51l"]
+size = Vector2(21, 14)
+
+[node name="DownedNPC" type="RigidBody2D" unique_id=736631857 groups=["crime_evidence"]]
+gravity_scale = 0.0
+lock_rotation = true
+linear_damp = 15.0
+script = ExtResource("1_bijei")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1445873343]
+scale = Vector2(0.7, 0.7)
+texture = SubResource("AtlasTexture_em3ne")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1789807600]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_iipco")
+
+[node name="DragArea" type="Area2D" parent="." unique_id=1310025579]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DragArea" unique_id=660576124]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_pe51l")
+
+[connection signal="input_event" from="DragArea" to="." method="_on_drag_area_input_event"]

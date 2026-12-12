@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c3m8p633tltuk"]
+
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="1_s2q2a"]
+[ext_resource type="Script" uid="uid://bya7d15umnhbt" path="res://scripts/ItemData.gd" id="1_ufgn5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qlq6d"]
+atlas = ExtResource("1_s2q2a")
+region = Rect2(38, 129, 5, 14)
+
+[resource]
+script = ExtResource("1_ufgn5")
+item_name = "нож"
+icon = SubResource("AtlasTexture_qlq6d")
+weight = 0.5
+tool_type = "knife"
+metadata/_custom_type_script = "uid://bya7d15umnhbt"

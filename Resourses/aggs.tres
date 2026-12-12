@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dllfsxwj7d6ru"]
+
+[ext_resource type="Script" uid="uid://bya7d15umnhbt" path="res://scripts/ItemData.gd" id="1_qa74a"]
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="1_ylngb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ylngb"]
+atlas = ExtResource("1_ylngb")
+region = Rect2(1, 120, 14, 8)
+
+[resource]
+script = ExtResource("1_qa74a")
+price = 11
+can_go_on_shelf = false
+item_name = "яйца"
+icon = SubResource("AtlasTexture_ylngb")
+weight = 0.5
+can_go_in_fridge = true
+is_perishable = true
+metadata/_custom_type_script = "uid://bya7d15umnhbt"

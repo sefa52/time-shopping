@@ -1,0 +1,73 @@
+[gd_scene format=4 uid="uid://cr5oguedder3g"]
+
+[ext_resource type="TileSet" uid="uid://d0woqdhc8me5t" path="res://assets/new_tile_set.tres" id="2_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cn6m2cw7c010n" path="res://scenes/item.tscn" id="3_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://bexs5lu31bmph" path="res://scenes/player.tscn" id="3_tbgi4"]
+[ext_resource type="Resource" uid="uid://dxu5brbr0yvsr" path="res://Resourses/juice.tres" id="4_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://dfnb1ve8vgx6b" path="res://scenes/hotbar.tscn" id="5_tbgi4"]
+[ext_resource type="Resource" uid="uid://dllfsxwj7d6ru" path="res://Resourses/aggs.tres" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://c8yykvf3c1qpt" path="res://scenes/fridge.tscn" id="7_o6xl0"]
+[ext_resource type="PackedScene" uid="uid://c5r04p21rmtr" path="res://scenes/tooltip.tscn" id="8_tipki"]
+[ext_resource type="Resource" uid="uid://bmbrr0xkrxckp" path="res://Resourses/chees.tres" id="9_85g3d"]
+[ext_resource type="PackedScene" uid="uid://dnvxpifemgmkh" path="res://scenes/fridge_ui.tscn" id="10_choun"]
+[ext_resource type="PackedScene" uid="uid://dc1stmflg6luj" path="res://scenes/cashier.tscn" id="11_ya4ey"]
+[ext_resource type="Script" uid="uid://cprw8kekj7t6j" path="res://scripts/spawner.gd" id="12_trceg"]
+[ext_resource type="PackedScene" uid="uid://b8o5x0a8x3txm" path="res://scenes/npc.tscn" id="13_a8y0u"]
+[ext_resource type="PackedScene" uid="uid://wkr0o3jycute" path="res://scenes/hud.tscn" id="14_a8y0u"]
+[ext_resource type="Resource" uid="uid://c3m8p633tltuk" path="res://Resourses/knife.tres" id="15_jkv2x"]
+
+[node name="Node2D" type="Node2D" unique_id=1878708130]
+y_sort_enabled = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1681126356]
+tile_map_data = PackedByteArray("AAD8/wUAAgAKAAEAAAD9/wUAAgAKAAEAAAD+/wUAAgAKAAEAAAD//wUAAgAKAAEAAAAAAAUAAgAKAAEAAAABAAUAAgAKAAEAAAACAAUAAgAKAAEAAAADAAUAAgAKAAEAAAAEAAUAAgAKAAEAAAAFAAUAAgAKAAEAAAAGAAUAAgAKAAEAAAAHAAUAAgAKAAEAAAAIAAUAAgAKAAEAAAAJAAUAAgAKAAEAAAAKAAUAAgAKAAEAAAALAAUAAgAKAAEAAAALAAYAAgAKAAEAAAALAAcAAgAKAAEAAAAKAAcAAgAKAAEAAAAKAAYAAgAKAAEAAAAJAAYAAgAKAAEAAAAIAAYAAgAKAAEAAAAHAAYAAgAKAAEAAAAGAAYAAgAKAAEAAAAGAAcAAgAKAAEAAAAJAAcAAgAKAAEAAAAIAAcAAgAKAAEAAAAHAAcAAgAKAAEAAAAFAAcAAgAKAAEAAAAEAAcAAgAKAAEAAAADAAcAAgAKAAEAAAACAAcAAgAKAAEAAAABAAcAAgAKAAEAAAADAAYAAgAKAAEAAAAEAAYAAgAKAAEAAAAFAAYAAgAKAAEAAAACAAYAAgAKAAEAAAABAAYAAgAKAAEAAAAAAAYAAgAKAAEAAAD//wYAAgAKAAEAAAD+/wYAAgAKAAEAAAD9/wYAAgAKAAEAAAD8/wYAAgAKAAEAAAD9/wcAAgAKAAEAAAD+/wcAAgAKAAEAAAD//wcAAgAKAAEAAAAAAAcAAgAKAAEAAAD8/wcAAgAKAAEAAAD8/wgAAgAKAAEAAAD9/wgAAgAKAAEAAAD+/wgAAgAKAAEAAAD//wgAAgAKAAEAAAAAAAgAAgAKAAEAAAABAAgAAgAKAAEAAAACAAgAAgAKAAEAAAADAAgAAgAKAAEAAAAEAAgAAgAKAAEAAAAFAAgAAgAKAAEAAAAGAAgAAgAKAAEAAAAHAAgAAgAKAAEAAAAIAAgAAgAKAAEAAAAJAAgAAgAKAAEAAAAKAAgAAgAKAAEAAAALAAgAAgAKAAEAAAALAAkAAgAKAAEAAAAKAAkAAgAKAAEAAAALAAoAAgAKAAEAAAAKAAoAAgAKAAEAAAAJAAoAAgAKAAEAAAAIAAoAAgAKAAEAAAAHAAoAAgAKAAEAAAAGAAoAAgAKAAEAAAAFAAoAAgAKAAEAAAAEAAoAAgAKAAEAAAADAAoAAgAKAAEAAAACAAoAAgAKAAEAAAABAAoAAgAKAAEAAAAAAAoAAgAKAAEAAAD//woAAgAKAAEAAAD+/woAAgAKAAEAAAD9/woAAgAKAAEAAAD8/wkAAgAKAAEAAAD8/woAAgAKAAEAAAD9/wkAAgAKAAEAAAD+/wkAAgAKAAEAAAD//wkAAgAKAAEAAAAAAAkAAgAKAAEAAAABAAkAAgAKAAEAAAACAAkAAgAKAAEAAAADAAkAAgAKAAEAAAAEAAkAAgAKAAEAAAAIAAkAAgAKAAEAAAAJAAkAAgAKAAEAAAAHAAkAAgAKAAEAAAAGAAkAAgAKAAEAAAAFAAkAAgAKAAEAAAAMAAcAAgAKAAEAAAAMAAgAAgAKAAEAAAANAAgAAgAKAAEAAAANAAcAAgAKAAEAAAAOAAcAAgAKAAEAAAAOAAgAAgAKAAEAAAA=")
+tile_set = ExtResource("2_jyhfs")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1558909060]
+tile_map_data = PackedByteArray("AAD8/wAAAgAAAAAAAAD9/wAAAgABAAAAAAD+/wAAAgABAAAAAAD//wAAAgABAAAAAAAAAAAAAgABAAAAAAABAAAAAgABAAAAAAACAAAAAgABAAAAAAADAAAAAgABAAAAAAAEAAAAAgABAAAAAAAFAAAAAgABAAAAAAAGAAAAAgABAAAAAAAHAAAAAgABAAAAAAAIAAAAAgABAAAAAAAJAAAAAgABAAAAAAAKAAAAAgABAAAAAAALAAAAAgACAAAAAAD8/wEAAgAAAAEAAAD8/wIAAgAAAAEAAAD8/wMAAgAAAAIAAAALAAEAAgACAAEAAAALAAIAAgACAAEAAAALAAMAAgACAAIAAAAKAAMAAgABAAIAAAAJAAMAAgABAAIAAAAIAAMAAgANAAEAAAAHAAMAAgABAAIAAAAGAAMAAgABAAIAAAAFAAMAAgABAAIAAAAEAAMAAgABAAIAAAADAAMAAgANAAEAAAACAAMAAgABAAIAAAABAAMAAgABAAIAAAAAAAMAAgABAAIAAAD//wMAAgABAAIAAAD+/wMAAgAMAAEAAAD9/wMAAgABAAIAAAD9/wIAAgABAAEAAAD9/wEAAgABAAEAAAD+/wEAAgABAAEAAAD//wEAAgABAAEAAAAAAAEAAgABAAEAAAABAAEAAgABAAEAAAACAAEAAgABAAEAAAADAAEAAgABAAEAAAAEAAEAAgABAAEAAAAFAAEAAgABAAEAAAAGAAEAAgABAAEAAAAHAAEAAgABAAEAAAAIAAEAAgABAAEAAAAJAAEAAgABAAEAAAAKAAEAAgABAAEAAAAKAAIAAgABAAEAAAAJAAIAAgABAAEAAAAIAAIAAgABAAEAAAAHAAIAAgABAAEAAAAGAAIAAgABAAEAAAAFAAIAAgABAAEAAAAEAAIAAgABAAEAAAADAAIAAgABAAEAAAACAAIAAgABAAEAAAABAAIAAgABAAEAAAAAAAIAAgABAAEAAAD//wIAAgABAAEAAAD+/wIAAgABAAEAAAD8/wQAAgAAAAMAAAD9/wQAAgABAAMAAAD+/wQAAgABAAMAAAD//wQAAgABAAMAAAAAAAQAAgABAAMAAAABAAQAAgABAAMAAAACAAQAAgABAAMAAAADAAQAAgABAAMAAAAEAAQAAgABAAMAAAAFAAQAAgABAAMAAAAGAAQAAgABAAMAAAAHAAQAAgABAAMAAAAIAAQAAgABAAMAAAAJAAQAAgABAAMAAAAKAAQAAgABAAMAAAALAAQAAgACAAMAAAALAAUAAgACAAQAAAD8/wUAAgAAAAQAAAD8/wYAAgAAAAUAAAALAAYAAgACAAUAAAD8/wcAAgAAAAUAAAALAAcAAgAGAAQAAAD8/wgAAgAAAAUAAAD8/wkAAgAAAAUAAAD8/woAAgAAAAYAAAALAAgAAgAGAAUAAAALAAoAAgACAAYAAAALAAkAAgACAAUAAAAMAAcAAgAEAAQAAAANAAcAAgAEAAQAAAAMAAYAAgAAAAIAAAAMAAUAAgAAAAIAAAAMAAQAAgAAAAEAAAAMAAMAAgAAAAEAAAAMAAIAAgAAAAEAAAAMAAEAAgAAAAEAAAAMAAAAAgAAAAAAAAANAAAAAgACAAAAAAANAAEAAgACAAEAAAANAAIAAgACAAEAAAANAAMAAgACAAEAAAANAAQAAgACAAEAAAANAAUAAgACAAIAAAANAAYAAgACAAIAAAAMAAgAAgAEAAUAAAANAAgAAgAEAAUAAAAOAAcAAgAFAAQAAAAOAAgAAgAFAAUAAAAKAAoAAgABAAYAAAAJAAoAAgABAAYAAAAIAAoAAgABAAYAAAAHAAoAAgABAAYAAAAGAAoAAgABAAYAAAAFAAoAAgABAAYAAAAEAAoAAgABAAYAAAADAAoAAgABAAYAAAACAAoAAgABAAYAAAABAAoAAgABAAYAAAAAAAoAAgABAAYAAAD//woAAgABAAYAAAD+/woAAgABAAYAAAD9/woAAgABAAYAAAA=")
+tile_set = ExtResource("2_jyhfs")
+
+[node name="Player" parent="." unique_id=1131820500 instance=ExtResource("3_tbgi4")]
+position = Vector2(64, 96)
+scale = Vector2(1.6394228, 1.6394228)
+
+[node name="juice" parent="." unique_id=1653417819 instance=ExtResource("3_jyhfs")]
+position = Vector2(16, 112)
+data = ExtResource("4_tbgi4")
+pickup_distance = 20.0
+
+[node name="Hotbar" parent="." unique_id=1328198123 instance=ExtResource("5_tbgi4")]
+
+[node name="aggs" parent="." unique_id=1572684831 instance=ExtResource("3_jyhfs")]
+position = Vector2(112, 136)
+data = ExtResource("6_tefeu")
+pickup_distance = 20.0
+
+[node name="fridge" parent="." unique_id=55739773 instance=ExtResource("7_o6xl0")]
+position = Vector2(144, 72)
+
+[node name="fridge2" parent="." unique_id=116052772 instance=ExtResource("7_o6xl0")]
+position = Vector2(0, 72)
+
+[node name="tooltip" parent="." unique_id=1989644145 instance=ExtResource("8_tipki")]
+
+[node name="chees" parent="." unique_id=1607448232 instance=ExtResource("3_jyhfs")]
+position = Vector2(96, 112)
+data = ExtResource("9_85g3d")
+pickup_distance = 20.0
+
+[node name="fridge_ui" parent="." unique_id=1429557834 instance=ExtResource("10_choun")]
+
+[node name="cashier" parent="." unique_id=342013806 instance=ExtResource("11_ya4ey")]
+position = Vector2(40, 128)
+
+[node name="Spawner" type="Marker2D" parent="." unique_id=911095500 groups=["spawner"]]
+position = Vector2(240, 120)
+script = ExtResource("12_trceg")
+npc_scene = ExtResource("13_a8y0u")
+
+[node name="HUD" parent="." unique_id=1221717794 instance=ExtResource("14_a8y0u")]
+
+[node name="Item" parent="." unique_id=1761939493 instance=ExtResource("3_jyhfs")]
+position = Vector2(136, 120)
+data = ExtResource("15_jkv2x")

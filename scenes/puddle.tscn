@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cj218iyl8le5p"]
+
+[ext_resource type="Script" uid="uid://e3okp5qyq41q" path="res://scripts/puddle.gd" id="1_qlq6d"]
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="1_sj7di"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iipco"]
+atlas = ExtResource("1_sj7di")
+region = Rect2(169, 75, 28, 21)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qlq6d"]
+radius = 11.0
+
+[node name="puddle" type="Area2D" unique_id=39527156 groups=["crime_evidence"]]
+script = ExtResource("1_qlq6d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=185755523]
+texture = SubResource("AtlasTexture_iipco")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=444226706]
+shape = SubResource("CircleShape2D_qlq6d")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

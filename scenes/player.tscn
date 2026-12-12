@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bexs5lu31bmph"]
+
+[ext_resource type="SpriteFrames" uid="uid://phmgn3ktvsvm" path="res://assets/playerAnim.tres" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://d0qj8swk5sdme" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="PackedScene" uid="uid://cn6m2cw7c010n" path="res://scenes/item.tscn" id="2_qhqgy"]
+[ext_resource type="PackedScene" uid="uid://cchagj23hnur6" path="res://scenes/footprint.tscn" id="3_dqkch"]
+[ext_resource type="AudioStream" uid="uid://c6s0kt8er5ljc" path="res://assets/FS_Forest_Floor_Walk_01.wav" id="5_qlg0r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m7wme"]
+size = Vector2(11.527267, 1.1145563)
+
+[node name="Player" type="CharacterBody2D" unique_id=1131820500]
+motion_mode = 1
+script = ExtResource("1_g2els")
+item_scene = ExtResource("2_qhqgy")
+footprint_scene = ExtResource("3_dqkch")
+step_distance = 300.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1115273841]
+position = Vector2(0, 6.9999995)
+scale = Vector2(0.52050495, 0.89721805)
+shape = SubResource("RectangleShape2D_m7wme")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=424118146]
+scale = Vector2(1, 0.95653635)
+zoom = Vector2(3, 3)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1255950849]
+position = Vector2(4.7683716e-07, 2.3841858e-07)
+scale = Vector2(0.42962965, 0.42962974)
+sprite_frames = ExtResource("1_3vyb7")
+animation = &"walk_up"
+autoplay = "wink"
+frame_progress = 0.5194143
+
+[node name="Hand" type="Node2D" parent="." unique_id=886306023]
+
+[node name="HeldItemSprite" type="Sprite2D" parent="Hand" unique_id=675448711]
+position = Vector2(3, 2)
+scale = Vector2(0.4, 0.4)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1016010479]
+stream = ExtResource("5_qlg0r")
+pitch_scale = 0.34
+max_distance = 4096.0
+attenuation = 2.4622886

@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dc1stmflg6luj"]
+
+[ext_resource type="Script" uid="uid://cdenjlhui35a0" path="res://scripts/cashier.gd" id="1_qxk7m"]
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="2_yvugg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_em3ne"]
+atlas = ExtResource("2_yvugg")
+region = Rect2(48, 6, 54, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iipco"]
+size = Vector2(52, 5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pe51l"]
+size = Vector2(50, 20)
+
+[node name="cashier" type="StaticBody2D" unique_id=342013806]
+script = ExtResource("1_qxk7m")
+queue_spacing = Vector2(24, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=403266319]
+position = Vector2(16, 8)
+texture = SubResource("AtlasTexture_em3ne")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=948501962]
+position = Vector2(15, 18.5)
+shape = SubResource("RectangleShape2D_iipco")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1249496246]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=714879617]
+position = Vector2(13, 10)
+shape = SubResource("RectangleShape2D_pe51l")
+
+[node name="QueueStart" type="Marker2D" parent="." unique_id=1245782727]
+position = Vector2(-34, 15)
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dnvxpifemgmkh"]
+
+[ext_resource type="Script" uid="uid://cw43q28k30mds" path="res://scripts/fridge_ui.gd" id="1_a5cbr"]
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="2_7248t"]
+[ext_resource type="FontFile" uid="uid://c88b66wljh6v3" path="res://assets/PressStart2P-Regular.ttf" id="3_m2rm3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnlnb"]
+atlas = ExtResource("2_7248t")
+region = Rect2(192, 0, 32, 16)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vy6iq"]
+texture = SubResource("AtlasTexture_wnlnb")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[node name="fridge_ui" type="CanvasLayer" unique_id=1429557834 groups=["fridge_ui"]]
+script = ExtResource("1_a5cbr")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=719639345]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_vy6iq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1107429415]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1192992454]
+layout_mode = 2
+
+[node name="CloseButton" type="Button" parent="Panel/VBoxContainer/HBoxContainer" unique_id=1521701020]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer" unique_id=165676024]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_m2rm3")
+text = "Холодильник"
+
+[node name="Grid" type="GridContainer" parent="Panel/VBoxContainer" unique_id=653056652]
+layout_mode = 2
+columns = 4

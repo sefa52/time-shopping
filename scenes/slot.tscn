@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cxw77kluuv7oe"]
+
+[ext_resource type="Script" uid="uid://codj13nji0pil" path="res://scripts/slot.gd" id="1_ic0fu"]
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="2_vqyee"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_em3ne"]
+atlas = ExtResource("2_vqyee")
+region = Rect2(176, 48, 16, 16)
+
+[node name="Slot" type="Control" unique_id=1005134632]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 3
+anchor_right = 0.05
+anchor_bottom = 0.080000006
+script = ExtResource("1_ic0fu")
+
+[node name="Frame" type="TextureRect" parent="." unique_id=1996911690]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_em3ne")
+
+[node name="ItemIcon" type="TextureRect" parent="Frame" unique_id=406331808]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.25
+anchor_top = 0.25
+anchor_right = 0.75000006
+anchor_bottom = 0.75000006
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(12, 12)
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

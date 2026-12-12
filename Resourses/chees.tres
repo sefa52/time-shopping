@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bmbrr0xkrxckp"]
+
+[ext_resource type="Script" uid="uid://bya7d15umnhbt" path="res://scripts/ItemData.gd" id="1_ibwyp"]
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="1_s2f7a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s2f7a"]
+atlas = ExtResource("1_s2f7a")
+region = Rect2(0, 134, 16, 10)
+
+[resource]
+script = ExtResource("1_ibwyp")
+price = 20
+can_go_on_shelf = false
+item_name = "Сыр"
+icon = SubResource("AtlasTexture_s2f7a")
+weight = 1.0
+can_go_in_fridge = true
+max_fridge_count = 7
+is_perishable = true
+spoil_time = 700.0
+metadata/_custom_type_script = "uid://bya7d15umnhbt"

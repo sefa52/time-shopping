@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dxu5brbr0yvsr"]
+
+[ext_resource type="Script" uid="uid://bya7d15umnhbt" path="res://scripts/ItemData.gd" id="1_elstk"]
+[ext_resource type="Texture2D" uid="uid://h7cas2pvnhsr" path="res://assets/sptites.png" id="1_taore"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_taore"]
+atlas = ExtResource("1_taore")
+region = Rect2(18, 145, 12, 15)
+
+[resource]
+script = ExtResource("1_elstk")
+item_name = "сок"
+icon = SubResource("AtlasTexture_taore")
+weight = 0.5
+metadata/_custom_type_script = "uid://bya7d15umnhbt"
